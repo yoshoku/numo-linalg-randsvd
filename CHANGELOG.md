@@ -1,3 +1,7 @@
+## [0.7.0] - 2026-12-06
+
+- relax numo-narray-alt upper bound to < 0.13.0.
+
 ## [0.6.0] - 2026-02-06
 
 - relax numo-narray-alt upper bound to < 0.12.0.
